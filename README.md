@@ -2,7 +2,7 @@
 > **Python retail sales analysis and data visualization project using Pandas and Matplotlib to track monthly trends, categories, and revenue drivers.**
 
 ## 🖼️ Project Preview
-![Retail Sales Analysis & Visualization Preview](project-preview.png)
+![Retail Sales Analysis & Visualization Preview](project-preview.jpg)
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Retail sales records needed programmatic aggregation and visual charts to reveal time trends and category performance clearly.
